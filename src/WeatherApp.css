@@ -1,0 +1,180 @@
+.container {
+    max-width: 60%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+    font-size: 50px;
+}
+
+.form-responsive {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.form-responsive input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.form-responsive button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 1s all ease;
+}
+
+.form-responsive button:hover {
+    background-color: #0056b3;
+}
+
+.weather-card {
+    background: #034e94;
+    color: white;
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 300px;
+    margin: 20px auto;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.weather-card p {
+    margin: 6px 0;
+}
+
+.clima-block {
+    display: flex;
+    flex-direction: column; /* texto arriba, ícono abajo */
+    align-items: center;
+    margin-top: 10px;
+}
+
+.weather-icon {
+    width: 120px;
+    height: 120px;
+    margin-top: 5px;
+}
+
+.clima {
+    text-transform: capitalize;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Historial */
+.history {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.history h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.history ul {
+    list-style: none;
+    padding: 0;
+}
+
+.history li {
+    cursor: pointer;
+    color: #ddd;
+    margin: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.history li:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .container {
+        max-width: 90%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .form-responsive input[type="text"],
+    .form-responsive button {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .weather-card {
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    .weather-icon {
+        width: 70px;
+        height: 70px;
+    }
+
+    .weather-card h2 {
+        font-size: 1.3rem;
+    }
+
+    .weather-card p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .form-responsive {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-responsive input[type="text"] {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .form-responsive button {
+        width: 100%;
+    }
+
+    .weather-card {
+        padding: 10px;
+    }
+
+    .weather-icon {
+        width: 80px;
+        height: 80px;
+    }
+
+    .weather-card h2 {
+        font-size: 1.1rem;
+    }
+
+    .weather-card p {
+        font-size: 0.85rem;
+    }
+}
